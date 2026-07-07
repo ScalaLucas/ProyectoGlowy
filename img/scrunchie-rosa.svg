@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="700" viewBox="0 0 700 700">
+<defs>
+<pattern id="p" width="34" height="34" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+<rect width="34" height="34" fill="#F3C6D1"></rect>
+<rect width="17" height="34" fill="#C9A3A0" opacity="0.4"></rect>
+</pattern>
+</defs>
+<rect width="100%" height="100%" fill="url(#p)"></rect>
+<rect width="100%" height="100%" fill="#F3C6D1" opacity="0.08"></rect>
+<text x="50%" y="350" text-anchor="middle" dominant-baseline="middle" font-family="&#39;Courier New&#39;,monospace" font-size="27" fill="#3D332F" opacity="0.75">SCRUNCHIE ROSA FLUFFY</text>
+</svg>
